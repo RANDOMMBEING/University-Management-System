@@ -134,7 +134,7 @@ void updateStudent() {
         saveToFile();
         cout << "\n\tData Updated Successfully!" << endl;
     } else {
-        cout << "\n\tStudent Not Found!" << endl;
+        cout << "\n\tStudent was Not Found!" << endl;
     }
 }
 
